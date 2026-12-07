@@ -1,60 +1,60 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-30T18:57:52.831Z",
+  "checked_at": "2026-12-07T19:01:00.547Z",
   "packs": {
     "balanced": {
-      "checkedAt": "2026-11-30T18:57:49.275Z",
-      "maxPairwise": 0.24527368284974302,
+      "checkedAt": "2026-12-07T19:00:57.383Z",
+      "maxPairwise": 0.16775066124438576,
       "sampled": false,
       "unavailable": [],
       "pairs": [
         {
           "a": "hagezi-pro",
           "b": "hagezi-tif-medium",
-          "containment": 0.24527368284974302
+          "containment": 0.16775066124438576
         }
       ]
     },
     "family": {
-      "checkedAt": "2026-11-30T18:57:49.820Z",
-      "maxPairwise": 0.06590965809832793,
+      "checkedAt": "2026-12-07T19:00:57.908Z",
+      "maxPairwise": 0.08056989983201643,
       "sampled": false,
       "unavailable": [],
       "pairs": [
         {
           "a": "hagezi-light",
           "b": "hagezi-nsfw",
-          "containment": 0.001035687546793112
+          "containment": 0.0011665526037454115
         },
         {
           "a": "hagezi-light",
           "b": "hagezi-gambling-mini",
-          "containment": 0.007220693035707553
+          "containment": 0.0016331736452435762
         },
         {
           "a": "hagezi-light",
           "b": "hagezi-tif-mini",
-          "containment": 0.06590965809832793
+          "containment": 0.08056989983201643
         },
         {
           "a": "hagezi-nsfw",
           "b": "hagezi-gambling-mini",
-          "containment": 0.00016967685984691376
+          "containment": 0.00012392768131308263
         },
         {
           "a": "hagezi-nsfw",
           "b": "hagezi-tif-mini",
-          "containment": 0.0019669130176535312
+          "containment": 0.0026108599583481483
         },
         {
           "a": "hagezi-gambling-mini",
           "b": "hagezi-tif-mini",
-          "containment": 0.010048640699822782
+          "containment": 0.0048744887983145834
         }
       ]
     },
     "privacy": {
-      "checkedAt": "2026-11-30T18:57:49.899Z",
+      "checkedAt": "2026-12-07T19:00:57.954Z",
       "maxPairwise": 0.0125,
       "sampled": false,
       "unavailable": [],
@@ -77,20 +77,20 @@
       ]
     },
     "security": {
-      "checkedAt": "2026-11-30T18:57:50.914Z",
-      "maxPairwise": 0.048460542788634965,
+      "checkedAt": "2026-12-07T19:00:58.702Z",
+      "maxPairwise": 0.05772066932794734,
       "sampled": false,
       "unavailable": [],
       "pairs": [
         {
           "a": "hagezi-tif-medium",
           "b": "phishdestroy",
-          "containment": 0.048460542788634965
+          "containment": 0.05772066932794734
         }
       ]
     },
     "smart-home": {
-      "checkedAt": "2026-11-30T18:57:51.003Z",
+      "checkedAt": "2026-12-07T19:00:58.781Z",
       "maxPairwise": 0.034013605442176874,
       "sampled": false,
       "unavailable": [],
@@ -148,28 +148,28 @@
       ]
     },
     "starter": {
-      "checkedAt": "2026-11-30T18:57:51.317Z",
-      "maxPairwise": 0.06590965809832793,
+      "checkedAt": "2026-12-07T19:00:59.051Z",
+      "maxPairwise": 0.08056989983201643,
       "sampled": false,
       "unavailable": [],
       "pairs": [
         {
           "a": "hagezi-light",
           "b": "hagezi-tif-mini",
-          "containment": 0.06590965809832793
+          "containment": 0.08056989983201643
         }
       ]
     },
     "strict": {
-      "checkedAt": "2026-11-30T18:57:52.831Z",
-      "maxPairwise": 0.22211087648974626,
+      "checkedAt": "2026-12-07T19:01:00.547Z",
+      "maxPairwise": 0.16065054166488638,
       "sampled": false,
       "unavailable": [],
       "pairs": [
         {
           "a": "hagezi-ultimate",
           "b": "hagezi-tif",
-          "containment": 0.22211087648974626
+          "containment": 0.16065054166488638
         }
       ]
     }
