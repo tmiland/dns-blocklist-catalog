@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-07T19:00:56.418Z",
+  "checked_at": "2026-12-15T01:20:52.065Z",
   "lists": {
     "1hosts-lite": {
-      "checkedAt": "2026-12-07T19:00:39.226Z",
+      "checkedAt": "2026-12-15T01:20:38.606Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/badmojr/1Hosts/master/Lite/domains.txt",
       "bytes": 4933386,
@@ -26,7 +26,7 @@
       "reasons": []
     },
     "1hosts-xtra": {
-      "checkedAt": "2026-12-07T19:00:41.085Z",
+      "checkedAt": "2026-12-15T01:20:38.734Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/badmojr/1Hosts/master/Xtra/domains.txt",
       "bytes": 22366581,
@@ -49,13 +49,13 @@
       "reasons": []
     },
     "adaway": {
-      "checkedAt": "2026-12-07T19:00:39.262Z",
+      "checkedAt": "2026-12-15T01:20:38.756Z",
       "httpStatus": 200,
       "finalUrl": "https://adaway.org/hosts.txt",
       "bytes": 243454,
       "contentType": "text/plain; charset=utf-8",
-      "lastModified": "Sun, 28 Dec 2025 15:49:34 GMT",
-      "etag": "W/\"6951518e-3b6fe\"",
+      "lastModified": "Sun, 28 Dec 2025 15:49:33 GMT",
+      "etag": "W/\"6951518d-3b6fe\"",
       "formatDetected": "hosts",
       "declaredFormat": "hosts",
       "entries": 6540,
@@ -72,21 +72,21 @@
       "reasons": []
     },
     "adguard-dns": {
-      "checkedAt": "2026-12-07T19:00:39.222Z",
+      "checkedAt": "2026-12-15T01:20:39.054Z",
       "httpStatus": 200,
       "finalUrl": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
-      "bytes": 4937885,
+      "bytes": 5038888,
       "contentType": "text/plain; charset=utf-8",
-      "lastModified": "Mon, 07 Dec 2026 18:12:09 GMT",
-      "etag": "W/\"6b16f6f9-4b589d\"",
+      "lastModified": "Tue, 15 Dec 2026 00:28:46 GMT",
+      "etag": "W/\"6b2089be-4ce328\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 201082,
-      "rules": 201828,
-      "exceptions": 215,
-      "nonDomainRules": 519,
+      "entries": 205190,
+      "rules": 205938,
+      "exceptions": 216,
+      "nonDomainRules": 520,
       "maintenance": {
-        "lastPush": "2026-12-07T18:11:46Z",
+        "lastPush": "2026-12-15T00:28:26Z",
         "archived": false,
         "stale": false
       },
@@ -95,21 +95,21 @@
       "reasons": []
     },
     "anti-ad": {
-      "checkedAt": "2026-12-07T19:00:39.670Z",
+      "checkedAt": "2026-12-15T01:20:39.297Z",
       "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-adguard.txt",
-      "bytes": 2232318,
+      "bytes": 2242590,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"0487fe9c85695560bced6dd755b24a187b56673257319e7d5a2cb0c0f3c0762f\"",
+      "etag": "W/\"6852c70681207d860c457e89a4aa856e6bdd4e2be8626181695737d68ba5bfff\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 100564,
-      "rules": 100670,
+      "entries": 101285,
+      "rules": 101391,
       "exceptions": 49,
       "nonDomainRules": 57,
       "maintenance": {
-        "lastPush": "2026-12-05T01:08:27Z",
+        "lastPush": "2026-12-14T08:05:15Z",
         "archived": false,
         "stale": false
       },
@@ -118,7 +118,7 @@
       "reasons": []
     },
     "blocklistproject-ads": {
-      "checkedAt": "2026-12-07T19:00:39.671Z",
+      "checkedAt": "2026-12-15T01:20:39.059Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/blocklistproject/Lists/master/ads.txt",
       "bytes": 6862355,
@@ -141,7 +141,7 @@
       "reasons": []
     },
     "blocklistproject-phishing": {
-      "checkedAt": "2026-12-07T19:00:39.277Z",
+      "checkedAt": "2026-12-15T01:20:38.768Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/blocklistproject/Lists/master/phishing.txt",
       "bytes": 5686136,
@@ -164,7 +164,7 @@
       "reasons": []
     },
     "blocklistproject-tracking": {
-      "checkedAt": "2026-12-07T19:00:39.502Z",
+      "checkedAt": "2026-12-15T01:20:39.419Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/blocklistproject/Lists/master/tracking.txt",
       "bytes": 4215541,
@@ -187,19 +187,19 @@
       "reasons": []
     },
     "dan-pollock": {
-      "checkedAt": "2026-12-07T19:00:39.824Z",
+      "checkedAt": "2026-12-15T01:20:39.341Z",
       "httpStatus": 200,
       "finalUrl": "https://someonewhocares.org/hosts/zero/hosts",
-      "bytes": 368533,
+      "bytes": 368611,
       "contentType": "text/plain; charset=UTF-8",
-      "lastModified": "Mon, 30 Nov 2026 23:48:54 GMT",
-      "etag": "W/\"59f95-661870d7383e8\"",
+      "lastModified": "Mon, 14 Dec 2026 04:33:04 GMT",
+      "etag": "W/\"59fe3-66290899f7c90\"",
       "formatDetected": "hosts",
       "declaredFormat": "hosts",
-      "entries": 13118,
-      "rules": 13130,
+      "entries": 13119,
+      "rules": 13132,
       "exceptions": 0,
-      "nonDomainRules": 12,
+      "nonDomainRules": 13,
       "maintenance": {
         "lastPush": null,
         "archived": false,
@@ -210,7 +210,7 @@
       "reasons": []
     },
     "fademind-2o7net": {
-      "checkedAt": "2026-12-07T19:00:39.675Z",
+      "checkedAt": "2026-12-15T01:20:39.070Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.2o7Net/hosts",
       "bytes": 68159,
@@ -235,7 +235,7 @@
       ]
     },
     "fademind-risk": {
-      "checkedAt": "2026-12-07T19:00:39.686Z",
+      "checkedAt": "2026-12-15T01:20:39.086Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Risk/hosts",
       "bytes": 58157,
@@ -260,7 +260,7 @@
       ]
     },
     "fademind-spam": {
-      "checkedAt": "2026-12-07T19:00:39.681Z",
+      "checkedAt": "2026-12-15T01:20:39.097Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Spam/hosts",
       "bytes": 1628,
@@ -285,7 +285,7 @@
       ]
     },
     "fademind-unchecky": {
-      "checkedAt": "2026-12-07T19:00:39.827Z",
+      "checkedAt": "2026-12-15T01:20:39.111Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/FadeMind/hosts.extras/master/UncheckyAds/hosts",
       "bytes": 276,
@@ -310,21 +310,21 @@
       ]
     },
     "hagezi-fake": {
-      "checkedAt": "2026-12-07T19:00:39.873Z",
+      "checkedAt": "2026-12-15T01:20:39.583Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/fake.txt",
-      "bytes": 207828,
+      "bytes": 204616,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"32bd4-39bf0b6d2ffd31bd\"",
+      "etag": "W/\"e964-925e27de6778b8c3\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 10036,
-      "rules": 10036,
+      "entries": 9887,
+      "rules": 9887,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -333,21 +333,21 @@
       "reasons": []
     },
     "hagezi-light": {
-      "checkedAt": "2026-12-07T19:00:40.182Z",
+      "checkedAt": "2026-12-15T01:20:39.761Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/light.txt",
-      "bytes": 1564678,
+      "bytes": 2166206,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"17e006-5642e75d588e7453\"",
+      "etag": "W/\"932f8-fd4992925c57adf9\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 64292,
-      "rules": 64292,
+      "entries": 91306,
+      "rules": 91306,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -356,21 +356,21 @@
       "reasons": []
     },
     "hagezi-normal": {
-      "checkedAt": "2026-12-07T19:00:41.538Z",
+      "checkedAt": "2026-12-15T01:20:40.880Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/multi.txt",
-      "bytes": 3844268,
+      "bytes": 4132654,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"3aa8ac-0015983d63cb1386\"",
+      "etag": "W/\"1175f3-ba9b4bc3c143c574\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 166710,
-      "rules": 166710,
+      "entries": 178683,
+      "rules": 178683,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -379,21 +379,21 @@
       "reasons": []
     },
     "hagezi-popupads": {
-      "checkedAt": "2026-12-07T19:00:41.316Z",
+      "checkedAt": "2026-12-15T01:20:40.968Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/popupads.txt",
-      "bytes": 1467506,
+      "bytes": 1521432,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"166472-35e13ca2c2c73bc2\"",
+      "etag": "W/\"7ac3f-b450c43f24ccfe81\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 68875,
-      "rules": 68875,
+      "entries": 71360,
+      "rules": 71360,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -402,21 +402,21 @@
       "reasons": []
     },
     "hagezi-pro-plus": {
-      "checkedAt": "2026-12-07T19:00:41.859Z",
+      "checkedAt": "2026-12-15T01:20:41.439Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.plus.txt",
-      "bytes": 5267157,
+      "bytes": 5693297,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"505ed5-a8c5db9b1bb42ca5\"",
+      "etag": "W/\"1a79f9-9043557b476ff16f\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 231267,
-      "rules": 231267,
+      "entries": 251098,
+      "rules": 251098,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -425,21 +425,21 @@
       "reasons": []
     },
     "hagezi-pro": {
-      "checkedAt": "2026-12-07T19:00:42.118Z",
+      "checkedAt": "2026-12-15T01:20:41.719Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt",
-      "bytes": 5041186,
+      "bytes": 5484726,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"4cec22-199137b0fb1bab80\"",
+      "etag": "W/\"193971-95ce46f4dd4c642b\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 216637,
-      "rules": 216637,
+      "entries": 237143,
+      "rules": 237143,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -448,46 +448,44 @@
       "reasons": []
     },
     "hagezi-tif-medium": {
-      "checkedAt": "2026-12-07T19:00:42.554Z",
+      "checkedAt": "2026-12-15T01:20:42.190Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.medium.txt",
-      "bytes": 4799279,
+      "bytes": 5559978,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"136983-2f3381a8e4cd438a\"",
+      "etag": "W/\"188f00-3f9c537a1758a114\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 231217,
-      "rules": 231217,
+      "entries": 268260,
+      "rules": 268260,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
       "consecutiveFailures": 0,
-      "status": "warn",
-      "reasons": [
-        "entries_dropped"
-      ]
+      "status": "ok",
+      "reasons": []
     },
     "hagezi-tif-mini": {
-      "checkedAt": "2026-12-07T19:00:42.292Z",
+      "checkedAt": "2026-12-15T01:20:41.883Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.mini.txt",
-      "bytes": 2688457,
+      "bytes": 2675983,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"2905c9-ec2c3be41a5294c9\"",
+      "etag": "W/\"b0432-fda5bccdda45aca5\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 127090,
-      "rules": 127090,
+      "entries": 125133,
+      "rules": 125133,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -496,21 +494,21 @@
       "reasons": []
     },
     "hagezi-tif": {
-      "checkedAt": "2026-12-07T19:00:44.168Z",
+      "checkedAt": "2026-12-15T01:20:43.793Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/tif.txt",
-      "bytes": 16778257,
+      "bytes": 17429586,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"4fa658-ce3736fcbd1167d9\"",
+      "etag": "W/\"52436c-f3ba8aa127460098\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 802884,
-      "rules": 802884,
+      "entries": 836320,
+      "rules": 836320,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -519,21 +517,21 @@
       "reasons": []
     },
     "hagezi-ultimate": {
-      "checkedAt": "2026-12-07T19:00:42.924Z",
+      "checkedAt": "2026-12-15T01:20:42.531Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/ultimate.txt",
-      "bytes": 5939541,
+      "bytes": 6317614,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"5aa155-3eff4ff7dfcf22b2\"",
+      "etag": "W/\"1bef6a-a83aa09af5cd3c45\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 257447,
-      "rules": 257447,
+      "entries": 275133,
+      "rules": 275133,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -542,17 +540,17 @@
       "reasons": []
     },
     "hblock": {
-      "checkedAt": "2026-12-07T19:00:50.708Z",
+      "checkedAt": "2026-12-15T01:20:46.700Z",
       "httpStatus": 200,
       "finalUrl": "https://hblock.molinero.dev/hosts",
-      "bytes": 14531474,
+      "bytes": 14837610,
       "contentType": "text/plain; charset=UTF-8",
-      "lastModified": "Mon, 07 Dec 2026 01:35:57 GMT",
-      "etag": "W/\"6b160d7d-ddbb92\"",
+      "lastModified": "Mon, 14 Dec 2026 01:43:21 GMT",
+      "etag": "W/\"6b1f49b9-e2676a\"",
       "formatDetected": "hosts",
       "declaredFormat": "hosts",
-      "entries": 496088,
-      "rules": 496102,
+      "entries": 506742,
+      "rules": 506756,
       "exceptions": 0,
       "nonDomainRules": 14,
       "maintenance": {
@@ -565,8 +563,8 @@
       "reasons": []
     },
     "hostsvn": {
-      "checkedAt": "2026-12-07T19:00:42.962Z",
-      "httpStatus": 200,
+      "checkedAt": "2026-12-15T01:20:42.548Z",
+      "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/bigdargon/hostsVN/master/hosts",
       "bytes": 530410,
       "contentType": "text/plain; charset=utf-8",
@@ -588,21 +586,21 @@
       "reasons": []
     },
     "kadhosts": {
-      "checkedAt": "2026-12-07T19:00:43.069Z",
+      "checkedAt": "2026-12-15T01:20:42.691Z",
       "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt",
-      "bytes": 1671956,
+      "bytes": 1893848,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"ed32fef7b2a07713c22acc9ed0d2e70fefbacac56548bd4c2c5e10d44952c8cf\"",
+      "etag": "W/\"a30ab7292a641f5d45f3b4c5ee4f680e3c8498727a57b942bede21ea27418f32\"",
       "formatDetected": "hosts",
       "declaredFormat": "hosts",
-      "entries": 52701,
-      "rules": 52703,
+      "entries": 61043,
+      "rules": 61045,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T01:32:23Z",
+        "lastPush": "2026-12-14T22:14:54Z",
         "archived": false,
         "stale": false
       },
@@ -611,7 +609,7 @@
       "reasons": []
     },
     "lightswitch05": {
-      "checkedAt": "2026-12-07T19:00:43.113Z",
+      "checkedAt": "2026-12-15T01:20:46.702Z",
       "httpStatus": 304,
       "finalUrl": "https://www.github.developerdan.com/hosts/lists/ads-and-tracking-extended.txt",
       "bytes": 14407741,
@@ -636,7 +634,7 @@
       ]
     },
     "nocoin": {
-      "checkedAt": "2026-12-07T19:00:43.117Z",
+      "checkedAt": "2026-12-15T01:20:45.701Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt",
       "bytes": 8150,
@@ -659,7 +657,7 @@
       "reasons": []
     },
     "notracking": {
-      "checkedAt": "2026-12-07T19:00:44.171Z",
+      "checkedAt": "2026-12-15T01:20:45.766Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/notracking/hosts-blocklists/master/hostnames.txt",
       "bytes": 17939200,
@@ -684,17 +682,17 @@
       ]
     },
     "oisd-big": {
-      "checkedAt": "2026-12-07T19:00:52.347Z",
+      "checkedAt": "2026-12-15T01:20:49.115Z",
       "httpStatus": 200,
       "finalUrl": "https://big.oisd.nl/",
-      "bytes": 4842749,
+      "bytes": 4916224,
       "contentType": "text/plain",
-      "lastModified": "Mon, 07 Dec 2026 18:06:27 GMT",
-      "etag": "\"6b16f5a3-19094b\"",
+      "lastModified": "Tue, 15 Dec 2026 01:20:39 GMT",
+      "etag": "\"6b2095e7-1942a2\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 214868,
-      "rules": 214868,
+      "entries": 218509,
+      "rules": 218509,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
@@ -707,7 +705,7 @@
       "reasons": []
     },
     "oisd-small": {
-      "checkedAt": "2026-12-07T19:00:49.609Z",
+      "checkedAt": "2026-12-15T01:20:47.373Z",
       "httpStatus": 429,
       "finalUrl": "",
       "bytes": 0,
@@ -726,27 +724,26 @@
         "stale": false
       },
       "error": "",
-      "consecutiveFailures": 1,
+      "consecutiveFailures": 2,
       "status": "fail",
       "reasons": [
         "http_429",
         "unparseable",
-        "no_entries",
-        "entries_dropped"
+        "no_entries"
       ]
     },
     "peter-lowe": {
-      "checkedAt": "2026-12-07T19:00:56.418Z",
+      "checkedAt": "2026-12-15T01:20:47.770Z",
       "httpStatus": 200,
       "finalUrl": "https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext",
-      "bytes": 95887,
+      "bytes": 95996,
       "contentType": "text/plain;charset=UTF-8",
-      "lastModified": "Sun, 06 Dec 2026 12:13:40 GMT",
+      "lastModified": "Sun, 13 Dec 2026 21:29:06 GMT",
       "etag": null,
       "formatDetected": "hosts",
       "declaredFormat": "hosts",
-      "entries": 3579,
-      "rules": 3579,
+      "entries": 3582,
+      "rules": 3582,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
@@ -759,21 +756,21 @@
       "reasons": []
     },
     "phishdestroy": {
-      "checkedAt": "2026-12-07T19:00:51.194Z",
+      "checkedAt": "2026-12-15T01:20:47.761Z",
       "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/phishdestroy/destroylist/main/list.txt",
-      "bytes": 4976236,
+      "bytes": 5035695,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"3dfef20cf58f5647228c3b2f274d36b09b10c5879addd5a059bc2b5c3824e974\"",
+      "etag": "W/\"50c5effd23f812b25cc935cf97f2a780c0d8ad05baf2812fdbff3cdc0a186c1e\"",
       "formatDetected": "domains",
       "declaredFormat": "domains",
-      "entries": 238269,
-      "rules": 238269,
+      "entries": 241306,
+      "rules": 241306,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T11:46:01Z",
+        "lastPush": "2026-12-15T00:51:52Z",
         "archived": false,
         "stale": false
       },
@@ -782,17 +779,17 @@
       "reasons": []
     },
     "phishing-army": {
-      "checkedAt": "2026-12-07T19:00:51.842Z",
+      "checkedAt": "2026-12-15T01:20:48.306Z",
       "httpStatus": 200,
       "finalUrl": "https://phishing.army/download/phishing_army_blocklist_extended.txt",
-      "bytes": 3217273,
+      "bytes": 3255882,
       "contentType": "text/plain",
-      "lastModified": "Mon, 07 Dec 2026 17:00:34 GMT",
+      "lastModified": "Mon, 14 Dec 2026 23:00:27 GMT",
       "etag": "",
       "formatDetected": "domains",
       "declaredFormat": "domains",
-      "entries": 147484,
-      "rules": 147484,
+      "entries": 150027,
+      "rules": 150027,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
@@ -805,7 +802,7 @@
       "reasons": []
     },
     "rpi-crypto": {
-      "checkedAt": "2026-12-07T19:00:52.045Z",
+      "checkedAt": "2026-12-15T01:20:48.031Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/crypto",
       "bytes": 2666704,
@@ -819,7 +816,7 @@
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T17:49:47Z",
+        "lastPush": "2026-12-14T23:00:05Z",
         "archived": false,
         "stale": false
       },
@@ -828,21 +825,21 @@
       "reasons": []
     },
     "rpi-phishing": {
-      "checkedAt": "2026-12-07T19:00:53.100Z",
+      "checkedAt": "2026-12-15T01:20:49.353Z",
       "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/Phishing-Angriffe",
-      "bytes": 3622818,
+      "bytes": 3689911,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"d948e15ffd6997527f8cf644abd4284d3c029315cdacded76b4e33c13daa8e34\"",
+      "etag": "W/\"f21931e9da340b68e778c4fc5c49ed595fc0c4ca97aecbde66f47fd243e2eb55\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 146410,
-      "rules": 146410,
+      "entries": 149221,
+      "rules": 149221,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T17:49:47Z",
+        "lastPush": "2026-12-14T23:00:05Z",
         "archived": false,
         "stale": false
       },
@@ -851,21 +848,21 @@
       "reasons": []
     },
     "shadowwhisperer-ads": {
-      "checkedAt": "2026-12-07T19:00:54.429Z",
+      "checkedAt": "2026-12-15T01:20:50.545Z",
       "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Ads",
-      "bytes": 546542,
+      "bytes": 550112,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"c94152f9ab9f8c679d4788cf1307301d325479531269e01a72a19580224b8633\"",
+      "etag": "W/\"e7a90e08d048e2a01e8bf5c01fc188e8651e096eddbbfa89036a1b88c4613ac4\"",
       "formatDetected": "domains",
       "declaredFormat": "domains",
-      "entries": 31624,
-      "rules": 31624,
+      "entries": 31836,
+      "rules": 31836,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T18:10:59Z",
+        "lastPush": "2026-12-14T17:37:20Z",
         "archived": false,
         "stale": false
       },
@@ -874,7 +871,7 @@
       "reasons": []
     },
     "spam404": {
-      "checkedAt": "2026-12-07T19:00:54.489Z",
+      "checkedAt": "2026-12-15T01:20:50.851Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/Spam404/lists/master/main-blacklist.txt",
       "bytes": 146593,
@@ -899,21 +896,21 @@
       ]
     },
     "stevenblack-fakenews": {
-      "checkedAt": "2026-12-07T19:00:54.901Z",
+      "checkedAt": "2026-12-15T01:20:51.307Z",
       "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/fakenews/hosts",
-      "bytes": 2528911,
+      "bytes": 2812545,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"ef81abb14cca73347319ed2f0f845222c0fb90eb4663c9b0288727b7f3312dde\"",
+      "etag": "W/\"2f7f1569c08f35225a8b842d4ee77addf90b7ee87174c9a02958ba3c478b38c9\"",
       "formatDetected": "hosts",
       "declaredFormat": "hosts",
-      "entries": 83150,
-      "rules": 83169,
+      "entries": 93346,
+      "rules": 93365,
       "exceptions": 0,
       "nonDomainRules": 19,
       "maintenance": {
-        "lastPush": "2026-12-03T15:32:50Z",
+        "lastPush": "2026-12-13T20:48:38Z",
         "archived": false,
         "stale": false
       },
@@ -922,21 +919,21 @@
       "reasons": []
     },
     "stevenblack": {
-      "checkedAt": "2026-12-07T19:00:55.924Z",
+      "checkedAt": "2026-12-15T01:20:51.630Z",
       "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
-      "bytes": 2457086,
+      "bytes": 2739162,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"248bf470d2e9611f515a43f0804cf224d1f821ad7a39058f99f703eb5fab03ac\"",
+      "etag": "W/\"5062a6233d2580d6ca237b2bf38f178815d6a88105799990217818349125ef7e\"",
       "formatDetected": "hosts",
       "declaredFormat": "hosts",
-      "entries": 80609,
-      "rules": 80628,
+      "entries": 90755,
+      "rules": 90774,
       "exceptions": 0,
       "nonDomainRules": 19,
       "maintenance": {
-        "lastPush": "2026-12-03T15:32:50Z",
+        "lastPush": "2026-12-13T20:48:38Z",
         "archived": false,
         "stale": false
       },
@@ -945,7 +942,7 @@
       "reasons": []
     },
     "windowsspyblocker-extra": {
-      "checkedAt": "2026-12-07T19:00:55.785Z",
+      "checkedAt": "2026-12-15T01:20:51.631Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/hosts/extra.txt",
       "bytes": 15517,
@@ -959,7 +956,7 @@
       "exceptions": 0,
       "nonDomainRules": 5,
       "maintenance": {
-        "lastPush": "2026-11-25T02:22:31Z",
+        "lastPush": "2026-12-10T00:01:18Z",
         "archived": false,
         "stale": false
       },
@@ -968,7 +965,7 @@
       "reasons": []
     },
     "windowsspyblocker-spy": {
-      "checkedAt": "2026-12-07T19:00:55.924Z",
+      "checkedAt": "2026-12-15T01:20:51.792Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/hosts/spy.txt",
       "bytes": 12383,
@@ -982,7 +979,7 @@
       "exceptions": 0,
       "nonDomainRules": 5,
       "maintenance": {
-        "lastPush": "2026-11-25T02:22:31Z",
+        "lastPush": "2026-12-10T00:01:18Z",
         "archived": false,
         "stale": false
       },
@@ -991,7 +988,7 @@
       "reasons": []
     },
     "windowsspyblocker-update": {
-      "checkedAt": "2026-12-07T19:00:55.924Z",
+      "checkedAt": "2026-12-15T01:20:51.792Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/hosts/update.txt",
       "bytes": 21459,
@@ -1005,7 +1002,7 @@
       "exceptions": 0,
       "nonDomainRules": 5,
       "maintenance": {
-        "lastPush": "2026-11-25T02:22:31Z",
+        "lastPush": "2026-12-10T00:01:18Z",
         "archived": false,
         "stale": false
       },
@@ -1014,21 +1011,21 @@
       "reasons": []
     },
     "abpindo": {
-      "checkedAt": "2026-12-07T19:00:38.884Z",
+      "checkedAt": "2026-12-15T01:20:38.630Z",
       "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt",
-      "bytes": 324516,
+      "bytes": 324945,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"85c326eed67d6ae73bb023d098b4bec15392392997ce8039508d124cf7a8b72c\"",
+      "etag": "W/\"74791c277958a587e951c0a78c5fde93bcc8fc27b15a614b5c4a99b83b2c0851\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
       "entries": 1817,
-      "rules": 10471,
+      "rules": 10485,
       "exceptions": 19,
-      "nonDomainRules": 8197,
+      "nonDomainRules": 8211,
       "maintenance": {
-        "lastPush": "2026-12-07T11:46:24Z",
+        "lastPush": "2026-12-14T14:00:34Z",
         "archived": false,
         "stale": false
       },
@@ -1037,21 +1034,21 @@
       "reasons": []
     },
     "hagezi-antipiracy": {
-      "checkedAt": "2026-12-07T19:00:39.788Z",
+      "checkedAt": "2026-12-15T01:20:39.417Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/anti.piracy.txt",
-      "bytes": 1407383,
+      "bytes": 1430360,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"157997-75acd5eec3d9d837\"",
+      "etag": "W/\"3ba20-dfb63b9c1648c658\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 61144,
-      "rules": 61144,
+      "entries": 62126,
+      "rules": 62126,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1060,21 +1057,21 @@
       "reasons": []
     },
     "hagezi-doh-vpn": {
-      "checkedAt": "2026-12-07T19:00:39.844Z",
+      "checkedAt": "2026-12-15T01:20:39.469Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/doh-vpn-proxy-bypass.txt",
-      "bytes": 323900,
+      "bytes": 323878,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"4f13c-baa4881dfd3035a6\"",
+      "etag": "W/\"16364-f0726c4099200476\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 15533,
-      "rules": 15533,
+      "entries": 15714,
+      "rules": 15714,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1083,21 +1080,21 @@
       "reasons": []
     },
     "hagezi-doh": {
-      "checkedAt": "2026-12-07T19:00:39.859Z",
+      "checkedAt": "2026-12-15T01:20:39.474Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/doh.txt",
-      "bytes": 76129,
+      "bytes": 75569,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"12961-c62f1d83e0f22129\"",
+      "etag": "W/\"5e83-baa1627f738e743f\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 3619,
-      "rules": 3619,
+      "entries": 3593,
+      "rules": 3593,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1106,21 +1103,21 @@
       "reasons": []
     },
     "hagezi-dyndns": {
-      "checkedAt": "2026-12-07T19:00:39.862Z",
+      "checkedAt": "2026-12-15T01:20:39.435Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/dyndns.txt",
-      "bytes": 30289,
+      "bytes": 30247,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"7651-52e4eb86235b15a7\"",
+      "etag": "W/\"24a0-fd7aa0901e5728a5\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 1908,
-      "rules": 1908,
+      "entries": 1902,
+      "rules": 1902,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1129,21 +1126,21 @@
       "reasons": []
     },
     "hagezi-gambling-medium": {
-      "checkedAt": "2026-12-07T19:00:40.085Z",
+      "checkedAt": "2026-12-15T01:20:39.570Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/gambling.medium.txt",
-      "bytes": 2202782,
+      "bytes": 1908727,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"219c9e-e2d4174e50026cb8\"",
+      "etag": "W/\"5c0ce-a07f09dffb7e18ec\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 105171,
-      "rules": 105171,
+      "entries": 91801,
+      "rules": 91801,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1152,21 +1149,21 @@
       "reasons": []
     },
     "hagezi-gambling-mini": {
-      "checkedAt": "2026-12-07T19:00:39.960Z",
+      "checkedAt": "2026-12-15T01:20:39.648Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/gambling.mini.txt",
-      "bytes": 1510378,
+      "bytes": 1052988,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"4afde-b314bc123e698b5b\"",
+      "etag": "W/\"371fd-e01bf6f6e13655b0\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 72623,
-      "rules": 72623,
+      "entries": 51368,
+      "rules": 51368,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1175,21 +1172,21 @@
       "reasons": []
     },
     "hagezi-gambling": {
-      "checkedAt": "2026-12-07T19:00:41.081Z",
+      "checkedAt": "2026-12-15T01:20:40.643Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/gambling.txt",
-      "bytes": 14027278,
+      "bytes": 14406498,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"d60a0e-0fb04affc6334a55\"",
+      "etag": "W/\"2ba520-919b182291a9338c\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 679266,
-      "rules": 679266,
+      "entries": 697876,
+      "rules": 697876,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1198,21 +1195,21 @@
       "reasons": []
     },
     "hagezi-hoster": {
-      "checkedAt": "2026-12-07T19:00:40.090Z",
+      "checkedAt": "2026-12-15T01:20:39.594Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/hoster.txt",
-      "bytes": 21206,
+      "bytes": 20990,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"1ac1-2174d831c9aa06aa\"",
+      "etag": "W/\"1a7f-d51951639b926750\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 1398,
-      "rules": 1398,
+      "entries": 1388,
+      "rules": 1388,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1221,21 +1218,21 @@
       "reasons": []
     },
     "hagezi-native-amazon": {
-      "checkedAt": "2026-12-07T19:00:40.102Z",
+      "checkedAt": "2026-12-15T01:20:39.651Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.amazon.txt",
-      "bytes": 12809,
+      "bytes": 12640,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"777-613cc532f49b4095\"",
+      "etag": "W/\"766-60c4866a1ba3de00\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 381,
-      "rules": 381,
+      "entries": 375,
+      "rules": 375,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1244,21 +1241,21 @@
       "reasons": []
     },
     "hagezi-native-apple": {
-      "checkedAt": "2026-12-07T19:00:40.182Z",
-      "httpStatus": 304,
+      "checkedAt": "2026-12-15T01:20:39.667Z",
+      "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.apple.txt",
-      "bytes": 3605,
+      "bytes": 3579,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"396-c94ba5fb89b9e40f\"",
+      "etag": "W/\"390-9486cf1773e94df0\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 99,
-      "rules": 99,
+      "entries": 98,
+      "rules": 98,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1267,8 +1264,8 @@
       "reasons": []
     },
     "hagezi-native-huawei": {
-      "checkedAt": "2026-12-07T19:00:40.195Z",
-      "httpStatus": 200,
+      "checkedAt": "2026-12-15T01:20:39.667Z",
+      "httpStatus": 304,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.huawei.txt",
       "bytes": 6612,
       "contentType": "text/plain; charset=utf-8",
@@ -1281,7 +1278,7 @@
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1290,21 +1287,21 @@
       "reasons": []
     },
     "hagezi-native-lgwebos": {
-      "checkedAt": "2026-12-07T19:00:40.206Z",
+      "checkedAt": "2026-12-15T01:20:39.767Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.lgwebos.txt",
-      "bytes": 16935,
+      "bytes": 16970,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"4227-a1956feca0fe475a\"",
+      "etag": "W/\"498-a096138a8b328866\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 462,
-      "rules": 462,
+      "entries": 463,
+      "rules": 463,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1313,8 +1310,8 @@
       "reasons": []
     },
     "hagezi-native-oppo-realme": {
-      "checkedAt": "2026-12-07T19:00:40.210Z",
-      "httpStatus": 200,
+      "checkedAt": "2026-12-15T01:20:39.765Z",
+      "httpStatus": 304,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.oppo-realme.txt",
       "bytes": 17300,
       "contentType": "text/plain; charset=utf-8",
@@ -1327,7 +1324,7 @@
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1336,21 +1333,21 @@
       "reasons": []
     },
     "hagezi-native-roku": {
-      "checkedAt": "2026-12-07T19:00:40.220Z",
-      "httpStatus": 304,
+      "checkedAt": "2026-12-15T01:20:39.781Z",
+      "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.roku.txt",
-      "bytes": 2522,
+      "bytes": 2282,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"295-2b02f3a28353a6a7\"",
+      "etag": "W/\"25d-cdfb3c2594b890ca\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 61,
-      "rules": 61,
+      "entries": 54,
+      "rules": 54,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1359,21 +1356,21 @@
       "reasons": []
     },
     "hagezi-native-samsung": {
-      "checkedAt": "2026-12-07T19:00:40.223Z",
+      "checkedAt": "2026-12-15T01:20:39.802Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.samsung.txt",
-      "bytes": 6866,
+      "bytes": 6713,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"1ad2-fee9bc5a920fc4dd\"",
+      "etag": "W/\"1a39-6c865977fc02c4b5\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 199,
-      "rules": 199,
+      "entries": 194,
+      "rules": 194,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1382,21 +1379,21 @@
       "reasons": []
     },
     "hagezi-native-tiktok": {
-      "checkedAt": "2026-12-07T19:00:40.243Z",
+      "checkedAt": "2026-12-15T01:20:39.797Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.tiktok.txt",
-      "bytes": 18344,
+      "bytes": 18161,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"47a8-18288aacc925ff5f\"",
+      "etag": "W/\"938-b6785b18464e6bfb\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 547,
-      "rules": 547,
+      "entries": 542,
+      "rules": 542,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1405,21 +1402,21 @@
       "reasons": []
     },
     "hagezi-native-vivo": {
-      "checkedAt": "2026-12-07T19:00:41.086Z",
+      "checkedAt": "2026-12-15T01:20:39.807Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.vivo.txt",
-      "bytes": 10401,
+      "bytes": 10228,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"28a1-efc0a654b8583ac6\"",
+      "etag": "W/\"595-1436bc8f5ded34ea\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 305,
-      "rules": 305,
+      "entries": 299,
+      "rules": 299,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1428,21 +1425,21 @@
       "reasons": []
     },
     "hagezi-native-winoffice": {
-      "checkedAt": "2026-12-07T19:00:41.087Z",
+      "checkedAt": "2026-12-15T01:20:39.814Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.winoffice.txt",
-      "bytes": 14657,
+      "bytes": 14339,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"3941-2ff785fe6c5a2464\"",
+      "etag": "W/\"944-4d201d37c94cd349\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 406,
-      "rules": 406,
+      "entries": 400,
+      "rules": 400,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1451,21 +1448,21 @@
       "reasons": []
     },
     "hagezi-native-xiaomi": {
-      "checkedAt": "2026-12-07T19:00:41.098Z",
+      "checkedAt": "2026-12-15T01:20:40.647Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.xiaomi.txt",
-      "bytes": 12193,
+      "bytes": 10514,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"2fa1-ae98bd1b5c655299\"",
+      "etag": "W/\"88e-78eb06f5c3fc240a\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 412,
-      "rules": 412,
+      "entries": 364,
+      "rules": 364,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1474,21 +1471,21 @@
       "reasons": []
     },
     "hagezi-nosafesearch": {
-      "checkedAt": "2026-12-07T19:00:41.095Z",
+      "checkedAt": "2026-12-15T01:20:40.646Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/nosafesearch.txt",
-      "bytes": 2696,
+      "bytes": 2659,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"41b-d2dc074af6bef456\"",
+      "etag": "W/\"a63-5ffd77fdd46b3856\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 103,
-      "rules": 103,
+      "entries": 101,
+      "rules": 101,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1497,44 +1494,46 @@
       "reasons": []
     },
     "hagezi-nrd": {
-      "checkedAt": "2026-12-07T19:00:49.143Z",
+      "checkedAt": "2026-12-15T01:20:45.699Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/nrd@latest/adblock/nrd7.txt",
-      "bytes": 63835682,
+      "bytes": 29691474,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"3ce0e22-e27448ff543cc8b5\"",
+      "etag": "W/\"78bc02-39ae43ace2ffa20f\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 3329338,
-      "rules": 3329338,
+      "entries": 1530616,
+      "rules": 1530616,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T07:04:27Z",
+        "lastPush": "2026-12-14T10:58:44Z",
         "archived": false,
         "stale": false
       },
       "consecutiveFailures": 0,
-      "status": "ok",
-      "reasons": []
+      "status": "warn",
+      "reasons": [
+        "entries_dropped"
+      ]
     },
     "hagezi-nsfw": {
-      "checkedAt": "2026-12-07T19:00:41.243Z",
+      "checkedAt": "2026-12-15T01:20:41.076Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/nsfw.txt",
-      "bytes": 1881792,
+      "bytes": 2035864,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"1cb6c0-e43b17f92eab5fb7\"",
+      "etag": "W/\"73756-dd1260afb9c8633b\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 98435,
-      "rules": 98435,
+      "entries": 105229,
+      "rules": 105229,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1543,21 +1542,21 @@
       "reasons": []
     },
     "hagezi-social": {
-      "checkedAt": "2026-12-07T19:00:41.561Z",
+      "checkedAt": "2026-12-15T01:20:41.108Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/social.txt",
-      "bytes": 158862,
+      "bytes": 157967,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"26c8e-ef0e7b2000583164\"",
+      "etag": "W/\"bbc2-51706da5a3aca37f\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 8129,
-      "rules": 8129,
+      "entries": 8079,
+      "rules": 8079,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1566,13 +1565,13 @@
       "reasons": []
     },
     "hagezi-tlds": {
-      "checkedAt": "2026-12-07T19:00:42.557Z",
+      "checkedAt": "2026-12-15T01:20:41.904Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/spam-tlds-adblock-aggressive.txt",
       "bytes": 5785,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"1699-1bdb3c33e1c743d3\"",
+      "etag": "W/\"1699-49f468eb9953d816\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
       "entries": 295,
@@ -1580,7 +1579,7 @@
       "exceptions": 0,
       "nonDomainRules": 151,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1589,21 +1588,21 @@
       "reasons": []
     },
     "hagezi-urlshortener": {
-      "checkedAt": "2026-12-07T19:00:42.587Z",
+      "checkedAt": "2026-12-15T01:20:42.215Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/urlshortener.txt",
-      "bytes": 131900,
+      "bytes": 132523,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"2033c-4a2b459bb6c0aae4\"",
+      "etag": "W/\"a420-0cc9fa9e7f90defc\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 9360,
-      "rules": 9360,
+      "entries": 9403,
+      "rules": 9403,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1612,17 +1611,17 @@
       "reasons": []
     },
     "oisd-nsfw": {
-      "checkedAt": "2026-12-07T19:00:52.894Z",
+      "checkedAt": "2026-12-15T01:20:48.850Z",
       "httpStatus": 200,
       "finalUrl": "https://nsfw.oisd.nl/",
-      "bytes": 9077983,
+      "bytes": 9121995,
       "contentType": "text/plain",
-      "lastModified": "Mon, 07 Dec 2026 18:42:04 GMT",
-      "etag": "\"6b16fdfc-228e79\"",
+      "lastModified": "Tue, 15 Dec 2026 00:14:09 GMT",
+      "etag": "\"6b208651-22d387\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 443829,
-      "rules": 443829,
+      "entries": 447901,
+      "rules": 447901,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
@@ -1635,7 +1634,7 @@
       "reasons": []
     },
     "perflyst-amazon": {
-      "checkedAt": "2026-12-07T19:00:49.625Z",
+      "checkedAt": "2026-12-15T01:20:46.787Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/AmazonFireTV.txt",
       "bytes": 1502,
@@ -1658,7 +1657,7 @@
       "reasons": []
     },
     "perflyst-android": {
-      "checkedAt": "2026-12-07T19:00:49.635Z",
+      "checkedAt": "2026-12-15T01:20:46.824Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/android-tracking.txt",
       "bytes": 2153,
@@ -1681,7 +1680,7 @@
       "reasons": []
     },
     "perflyst-smarttv": {
-      "checkedAt": "2026-12-07T19:00:49.686Z",
+      "checkedAt": "2026-12-15T01:20:46.927Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SmartTV-AGH.txt",
       "bytes": 10987,
@@ -1704,7 +1703,7 @@
       "reasons": []
     },
     "rpi-lg": {
-      "checkedAt": "2026-12-07T19:00:52.348Z",
+      "checkedAt": "2026-12-15T01:20:48.308Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/lg-tv",
       "bytes": 3442,
@@ -1718,7 +1717,7 @@
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T17:49:47Z",
+        "lastPush": "2026-12-14T23:00:05Z",
         "archived": false,
         "stale": false
       },
@@ -1727,7 +1726,7 @@
       "reasons": []
     },
     "rpi-streaming": {
-      "checkedAt": "2026-12-07T19:00:53.101Z",
+      "checkedAt": "2026-12-15T01:20:49.117Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/Streaming",
       "bytes": 489565,
@@ -1741,7 +1740,7 @@
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T17:49:47Z",
+        "lastPush": "2026-12-14T23:00:05Z",
         "archived": false,
         "stale": false
       },
@@ -1750,7 +1749,7 @@
       "reasons": []
     },
     "rpi-win10": {
-      "checkedAt": "2026-12-07T19:00:53.113Z",
+      "checkedAt": "2026-12-15T01:20:50.496Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/Win10Telemetry",
       "bytes": 2883,
@@ -1764,7 +1763,7 @@
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T17:49:47Z",
+        "lastPush": "2026-12-14T23:00:05Z",
         "archived": false,
         "stale": false
       },
@@ -1773,21 +1772,21 @@
       "reasons": []
     },
     "shadowwhisperer-dating": {
-      "checkedAt": "2026-12-07T19:00:54.374Z",
+      "checkedAt": "2026-12-15T01:20:50.549Z",
       "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Dating",
-      "bytes": 24055,
+      "bytes": 24078,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"e4488b56e547ebcb0522b5f245ad44a6ddf17347f5032a83b3b8a4562c1f7262\"",
+      "etag": "W/\"04bcde4bdc20d06cef07a6a9eb72be534ae7724faf6ccba514c0c3a73558301d\"",
       "formatDetected": "domains",
       "declaredFormat": "domains",
-      "entries": 1464,
-      "rules": 1464,
+      "entries": 1465,
+      "rules": 1465,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T18:10:59Z",
+        "lastPush": "2026-12-14T17:37:20Z",
         "archived": false,
         "stale": false
       },
@@ -1796,21 +1795,21 @@
       "reasons": []
     },
     "stevenblack-gambling": {
-      "checkedAt": "2026-12-07T19:00:55.353Z",
+      "checkedAt": "2026-12-15T01:20:51.791Z",
       "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/gambling/hosts",
-      "bytes": 2618240,
+      "bytes": 2902064,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"6c502c9b95976fe37eb9ad3ebaa19bfe9cd2b6f2dd26baf8e9f04456bdd2411a\"",
+      "etag": "W/\"87d5f14b1d36e89794f35bf91d2316a8dc67776da13c818dd2c46790ae25ddd0\"",
       "formatDetected": "hosts",
       "declaredFormat": "hosts",
-      "entries": 87695,
-      "rules": 87714,
+      "entries": 97900,
+      "rules": 97919,
       "exceptions": 0,
       "nonDomainRules": 19,
       "maintenance": {
-        "lastPush": "2026-12-03T15:32:50Z",
+        "lastPush": "2026-12-13T20:48:38Z",
         "archived": false,
         "stale": false
       },
@@ -1819,21 +1818,21 @@
       "reasons": []
     },
     "stevenblack-porn": {
-      "checkedAt": "2026-12-07T19:00:55.638Z",
+      "checkedAt": "2026-12-15T01:20:52.063Z",
       "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/porn/hosts",
-      "bytes": 4410173,
+      "bytes": 4694422,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"b075edd24b6a23316ad8efaa1084064a06c918a2cfc03dae73fc1ebd4ae4073d\"",
+      "etag": "W/\"e26f270a8da1888dc0dd4171fe617801e9b2a5acb0f8106cc308d744e6ec7e78\"",
       "formatDetected": "hosts",
       "declaredFormat": "hosts",
-      "entries": 157054,
-      "rules": 157079,
+      "entries": 167278,
+      "rules": 167303,
       "exceptions": 0,
       "nonDomainRules": 25,
       "maintenance": {
-        "lastPush": "2026-12-03T15:32:50Z",
+        "lastPush": "2026-12-13T20:48:38Z",
         "archived": false,
         "stale": false
       },
@@ -1842,21 +1841,21 @@
       "reasons": []
     },
     "stevenblack-social": {
-      "checkedAt": "2026-12-07T19:00:55.783Z",
+      "checkedAt": "2026-12-15T01:20:51.475Z",
       "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/social/hosts",
-      "bytes": 2599952,
+      "bytes": 2883586,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"f2fdbad2bb83b6f3c34ec3af244851b7ab0f77083e841476a41e2f64df7214cb\"",
+      "etag": "W/\"6c91139be3f057ab943ed6f4a25197d133ea0e1d25dff7742fca432337ccbd29\"",
       "formatDetected": "hosts",
       "declaredFormat": "hosts",
-      "entries": 84739,
-      "rules": 84758,
+      "entries": 94935,
+      "rules": 94954,
       "exceptions": 0,
       "nonDomainRules": 19,
       "maintenance": {
-        "lastPush": "2026-12-03T15:32:50Z",
+        "lastPush": "2026-12-13T20:48:38Z",
         "archived": false,
         "stale": false
       },
@@ -1865,7 +1864,7 @@
       "reasons": []
     },
     "yhosts": {
-      "checkedAt": "2026-12-07T19:00:55.929Z",
+      "checkedAt": "2026-12-15T01:20:52.065Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/VeleSila/yhosts/master/hosts",
       "bytes": 163921,
@@ -1890,21 +1889,21 @@
       ]
     },
     "hagezi-native-tiktok-extended": {
-      "checkedAt": "2026-12-07T19:00:40.236Z",
+      "checkedAt": "2026-12-15T01:20:39.788Z",
       "httpStatus": 200,
       "finalUrl": "https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/native.tiktok.extended.txt",
-      "bytes": 34929,
+      "bytes": 34538,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"8871-0cc6774726999f0e\"",
+      "etag": "W/\"f09-ca0b89d0fe39d457\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 1015,
-      "rules": 1015,
+      "entries": 1005,
+      "rules": 1005,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T15:31:59Z",
+        "lastPush": "2026-12-14T11:56:33Z",
         "archived": false,
         "stale": false
       },
@@ -1913,7 +1912,7 @@
       "reasons": []
     },
     "perflyst-session-replay": {
-      "checkedAt": "2026-12-07T19:00:49.683Z",
+      "checkedAt": "2026-12-15T01:20:46.915Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SessionReplay.txt",
       "bytes": 387,
@@ -1936,21 +1935,21 @@
       "reasons": []
     },
     "rpi-malware": {
-      "checkedAt": "2026-12-07T19:00:54.370Z",
+      "checkedAt": "2026-12-15T01:20:50.495Z",
       "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/malware",
-      "bytes": 20398200,
+      "bytes": 20635644,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"40e95563010b836e6e023b258fe2dcca6d1dfe4226fba3d435e91e7b7956a543\"",
+      "etag": "W/\"57fefbb6ffc8ad50fed01d0d3a56935a04b4f1c6f84919306be5568093bb3683\"",
       "formatDetected": "adblock",
       "declaredFormat": "adblock",
-      "entries": 855579,
-      "rules": 855579,
+      "entries": 865292,
+      "rules": 865292,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T17:49:47Z",
+        "lastPush": "2026-12-14T23:00:05Z",
         "archived": false,
         "stale": false
       },
@@ -1959,21 +1958,21 @@
       "reasons": []
     },
     "shadowwhisperer-crypto": {
-      "checkedAt": "2026-12-07T19:00:53.169Z",
-      "httpStatus": 304,
+      "checkedAt": "2026-12-15T01:20:50.499Z",
+      "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Cryptocurrency",
-      "bytes": 17994,
+      "bytes": 18009,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"f0548982d2b160cece21bae9ed4a1ca23a0e57c91ef975a3c5593fad2e90e988\"",
+      "etag": "W/\"006da84e3def50169923e2d32be11b2fc5cecb4693de0b6f69a0836205e06482\"",
       "formatDetected": "domains",
       "declaredFormat": "domains",
-      "entries": 1285,
-      "rules": 1285,
+      "entries": 1286,
+      "rules": 1286,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T18:10:59Z",
+        "lastPush": "2026-12-14T17:37:20Z",
         "archived": false,
         "stale": false
       },
@@ -1982,7 +1981,7 @@
       "reasons": []
     },
     "shadowwhisperer-dynamic": {
-      "checkedAt": "2026-12-07T19:00:54.430Z",
+      "checkedAt": "2026-12-15T01:20:50.592Z",
       "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Dynamic",
       "bytes": 19312,
@@ -1996,7 +1995,7 @@
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T18:10:59Z",
+        "lastPush": "2026-12-14T17:37:20Z",
         "archived": false,
         "stale": false
       },
@@ -2005,21 +2004,21 @@
       "reasons": []
     },
     "shadowwhisperer-malware": {
-      "checkedAt": "2026-12-07T19:00:54.473Z",
+      "checkedAt": "2026-12-15T01:20:50.590Z",
       "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Malware",
-      "bytes": 488274,
+      "bytes": 488314,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"1db0bcc9b1206c0570654d06dd5f8659487a4ee40a89d892b86a98f4f40954a0\"",
+      "etag": "W/\"cb70038c63fe6b012317bc4bc8d6d0f6d027011826be9ce331b4d8a3954b9964\"",
       "formatDetected": "domains",
       "declaredFormat": "domains",
-      "entries": 27234,
-      "rules": 27234,
+      "entries": 27236,
+      "rules": 27236,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T18:10:59Z",
+        "lastPush": "2026-12-14T17:37:20Z",
         "archived": false,
         "stale": false
       },
@@ -2028,8 +2027,8 @@
       "reasons": []
     },
     "shadowwhisperer-scam": {
-      "checkedAt": "2026-12-07T19:00:54.485Z",
-      "httpStatus": 200,
+      "checkedAt": "2026-12-15T01:20:50.836Z",
+      "httpStatus": 304,
       "finalUrl": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Scam",
       "bytes": 112379,
       "contentType": "text/plain; charset=utf-8",
@@ -2042,7 +2041,7 @@
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T18:10:59Z",
+        "lastPush": "2026-12-14T17:37:20Z",
         "archived": false,
         "stale": false
       },
@@ -2051,21 +2050,21 @@
       "reasons": []
     },
     "shadowwhisperer-tracking": {
-      "checkedAt": "2026-12-07T19:00:54.750Z",
+      "checkedAt": "2026-12-15T01:20:50.835Z",
       "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking",
-      "bytes": 2896562,
+      "bytes": 2897654,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"53d9a84b0725db2dd10d1c12a932290565b11494d77460cfdf97b678169794b8\"",
+      "etag": "W/\"b8eb25d13088f61f27b2fefde9bdfbff9258c9488f98dcbc3f2c8a2b4f9d1fd4\"",
       "formatDetected": "domains",
       "declaredFormat": "domains",
-      "entries": 134533,
-      "rules": 134543,
+      "entries": 134589,
+      "rules": 134599,
       "exceptions": 0,
       "nonDomainRules": 10,
       "maintenance": {
-        "lastPush": "2026-12-07T18:10:59Z",
+        "lastPush": "2026-12-14T17:37:20Z",
         "archived": false,
         "stale": false
       },
@@ -2074,21 +2073,21 @@
       "reasons": []
     },
     "shadowwhisperer-tunnels": {
-      "checkedAt": "2026-12-07T19:00:54.485Z",
-      "httpStatus": 304,
+      "checkedAt": "2026-12-15T01:20:50.839Z",
+      "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tunnels",
-      "bytes": 16916,
+      "bytes": 16947,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"65a2665807e5004edadeebab04490e4b6a344e5f21b0f017ba9c76f8fa4a27e3\"",
+      "etag": "W/\"7352406e4c8cc1c8e0ee85194bf667a4e545a98cad84377309975048d7ca49ac\"",
       "formatDetected": "domains",
       "declaredFormat": "domains",
-      "entries": 1028,
-      "rules": 1028,
+      "entries": 1030,
+      "rules": 1030,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T18:10:59Z",
+        "lastPush": "2026-12-14T17:37:20Z",
         "archived": false,
         "stale": false
       },
@@ -2097,21 +2096,21 @@
       "reasons": []
     },
     "shadowwhisperer-urlshortener": {
-      "checkedAt": "2026-12-07T19:00:54.499Z",
+      "checkedAt": "2026-12-15T01:20:50.845Z",
       "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/UrlShortener",
-      "bytes": 70802,
+      "bytes": 70825,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"1e2db29afd33cd33f89601b9dbd48b15894e7c740486c883e210817104b797ec\"",
+      "etag": "W/\"221475bbc699e8857b692db58640d4d5b9df3ec17a636188266806f258ea840c\"",
       "formatDetected": "domains",
       "declaredFormat": "domains",
-      "entries": 5986,
-      "rules": 5986,
+      "entries": 5988,
+      "rules": 5988,
       "exceptions": 0,
       "nonDomainRules": 0,
       "maintenance": {
-        "lastPush": "2026-12-07T18:10:59Z",
+        "lastPush": "2026-12-14T17:37:20Z",
         "archived": false,
         "stale": false
       },
@@ -2120,21 +2119,21 @@
       "reasons": []
     },
     "stevenblack-fakenews-gambling-porn": {
-      "checkedAt": "2026-12-07T19:00:55.194Z",
+      "checkedAt": "2026-12-15T01:20:51.150Z",
       "httpStatus": 200,
       "finalUrl": "https://raw.githubusercontent.com/StevenBlack/hosts/master/alternates/fakenews-gambling-porn/hosts",
-      "bytes": 4616842,
+      "bytes": 4901281,
       "contentType": "text/plain; charset=utf-8",
       "lastModified": null,
-      "etag": "W/\"a8871e49ee508264976ff4e29f9ce649f92b70108ce998acc3b44260121efc22\"",
+      "etag": "W/\"85ccaa37a12da78b05c2792936b73e0b941e360a10a46698e36e6e7f6d6c5132\"",
       "formatDetected": "hosts",
       "declaredFormat": "hosts",
-      "entries": 165973,
-      "rules": 165998,
+      "entries": 176206,
+      "rules": 176231,
       "exceptions": 0,
       "nonDomainRules": 25,
       "maintenance": {
-        "lastPush": "2026-12-03T15:32:50Z",
+        "lastPush": "2026-12-13T20:48:38Z",
         "archived": false,
         "stale": false
       },

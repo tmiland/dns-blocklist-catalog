@@ -1,60 +1,60 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-07T19:01:00.547Z",
+  "checked_at": "2026-12-15T01:20:56.343Z",
   "packs": {
     "balanced": {
-      "checkedAt": "2026-12-07T19:00:57.383Z",
-      "maxPairwise": 0.16775066124438576,
+      "checkedAt": "2026-12-15T01:20:53.084Z",
+      "maxPairwise": 0.14706738128471006,
       "sampled": false,
       "unavailable": [],
       "pairs": [
         {
           "a": "hagezi-pro",
           "b": "hagezi-tif-medium",
-          "containment": 0.16775066124438576
+          "containment": 0.14706738128471006
         }
       ]
     },
     "family": {
-      "checkedAt": "2026-12-07T19:00:57.908Z",
-      "maxPairwise": 0.08056989983201643,
+      "checkedAt": "2026-12-15T01:20:53.584Z",
+      "maxPairwise": 0.052362385823494624,
       "sampled": false,
       "unavailable": [],
       "pairs": [
         {
           "a": "hagezi-light",
           "b": "hagezi-nsfw",
-          "containment": 0.0011665526037454115
+          "containment": 0.0011937879219328412
         },
         {
           "a": "hagezi-light",
           "b": "hagezi-gambling-mini",
-          "containment": 0.0016331736452435762
+          "containment": 0.0020830088771219436
         },
         {
           "a": "hagezi-light",
           "b": "hagezi-tif-mini",
-          "containment": 0.08056989983201643
+          "containment": 0.052362385823494624
         },
         {
           "a": "hagezi-nsfw",
           "b": "hagezi-gambling-mini",
-          "containment": 0.00012392768131308263
+          "containment": 0.00017520635415044385
         },
         {
           "a": "hagezi-nsfw",
           "b": "hagezi-tif-mini",
-          "containment": 0.0026108599583481483
+          "containment": 0.0018435982476313563
         },
         {
           "a": "hagezi-gambling-mini",
           "b": "hagezi-tif-mini",
-          "containment": 0.0048744887983145834
+          "containment": 0.004613767325961689
         }
       ]
     },
     "privacy": {
-      "checkedAt": "2026-12-07T19:00:57.954Z",
+      "checkedAt": "2026-12-15T01:20:53.716Z",
       "maxPairwise": 0.0125,
       "sampled": false,
       "unavailable": [],
@@ -77,21 +77,21 @@
       ]
     },
     "security": {
-      "checkedAt": "2026-12-07T19:00:58.702Z",
-      "maxPairwise": 0.05772066932794734,
+      "checkedAt": "2026-12-15T01:20:54.509Z",
+      "maxPairwise": 0.06120030169162806,
       "sampled": false,
       "unavailable": [],
       "pairs": [
         {
           "a": "hagezi-tif-medium",
           "b": "phishdestroy",
-          "containment": 0.05772066932794734
+          "containment": 0.06120030169162806
         }
       ]
     },
     "smart-home": {
-      "checkedAt": "2026-12-07T19:00:58.781Z",
-      "maxPairwise": 0.034013605442176874,
+      "checkedAt": "2026-12-15T01:20:54.599Z",
+      "maxPairwise": 0.037037037037037035,
       "sampled": false,
       "unavailable": [],
       "pairs": [
@@ -108,7 +108,7 @@
         {
           "a": "perflyst-smarttv",
           "b": "hagezi-native-roku",
-          "containment": 0.03278688524590164
+          "containment": 0.037037037037037035
         },
         {
           "a": "perflyst-smarttv",
@@ -148,28 +148,28 @@
       ]
     },
     "starter": {
-      "checkedAt": "2026-12-07T19:00:59.051Z",
-      "maxPairwise": 0.08056989983201643,
+      "checkedAt": "2026-12-15T01:20:54.855Z",
+      "maxPairwise": 0.052362385823494624,
       "sampled": false,
       "unavailable": [],
       "pairs": [
         {
           "a": "hagezi-light",
           "b": "hagezi-tif-mini",
-          "containment": 0.08056989983201643
+          "containment": 0.052362385823494624
         }
       ]
     },
     "strict": {
-      "checkedAt": "2026-12-07T19:01:00.547Z",
-      "maxPairwise": 0.16065054166488638,
+      "checkedAt": "2026-12-15T01:20:56.343Z",
+      "maxPairwise": 0.1442865813988144,
       "sampled": false,
       "unavailable": [],
       "pairs": [
         {
           "a": "hagezi-ultimate",
           "b": "hagezi-tif",
-          "containment": 0.16065054166488638
+          "containment": 0.1442865813988144
         }
       ]
     }
